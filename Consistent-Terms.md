@@ -14,5 +14,5 @@ It is also worth noting that the `Commands\Builder` is modeled after OrientDb's 
 * **`Command`** not be aware of the context (not aware of either the driver or the connection) It's just a language building tool. `Command::getScript('language')` provided the proper CommandProcessor exists for that language.
 * **`Query`** is aware of context and uses (potentially wraps) `Command`
 Query can have a reference to a `Model` as part of it's "context". If it does it will delegate Object mapping to that Model and return the result instead of returning a generic Collection returned by the Driver
-* **`Driver`s** are responsible for mapping results to a consistent format. They provide several mapping methods that the Query can use depending on the user's expected result set (Query::all(), Query::one(), Query::tree() etc..)
-* **`Model`** is aware of the context and is a direct correlation to a __label__, connection/driver/etc.
+* **`Driver`**s are responsible for mapping results to a consistent format. They provide several mapping methods that the Query can use depending on the user's expected result set (Query::all(), Query::one(), Query::tree() etc..)
+* **`Model`** is aware of the context and is a direct correlation to a *label*, connection/driver/etc.
